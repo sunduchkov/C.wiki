@@ -4,7 +4,7 @@
 
 Переходим по [ссылке](https://cplayground.com/?p=okapi-manis-llama) и смотрим на текст программы (окно слева).
 
-![cplayground return](https://github.com/sunduchkov/C/blob/master/cplayground-return.png)
+![cplayground return](https://github.com/sunduchkov/C/blob/master/cplayground-exit-status.png)
 
 Это наверное самая простая программа, которую можно написать на языке С, но тем не менее она выполняет осмысленное действие - складывает два числа, а результат мы можем наблюдать в правом окне в **exit status**
 
