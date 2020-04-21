@@ -36,7 +36,7 @@
 
     #include <stdio.h>
 
-Запустите программу по [ссылке](https://cplayground.com/?p=donkey-squirrel-hare), нажав **Run** вверху-слева.
+Запустите программу по [ссылке](https://cplayground.com/?p=goldfinch-opossum-lobster), нажав **Run** вверху-слева.
 
 ![cplayground puts](https://github.com/sunduchkov/C/blob/master/cplayground-puts.png)
 
