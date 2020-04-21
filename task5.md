@@ -33,6 +33,6 @@
 
 Запустите программу по [ссылке](https://cplayground.com/?p=donkey-squirrel-hare).
 
-
+![cplayground puts](https://github.com/sunduchkov/C/blob/master/cplayground-puts.png)
 
 [Дальше…](task6)
