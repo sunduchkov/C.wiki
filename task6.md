@@ -20,7 +20,7 @@
 
 В этой строке можно написать любой текст. Например, запустите [эту программу](https://cplayground.com/?p=lobster-goat-lion)
 
-
+![cplayground task6 3](https://github.com/sunduchkov/C/blob/master/cplayground-task6-3.png)
 
 
 [Дальше…](task7)
