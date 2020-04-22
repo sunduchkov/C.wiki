@@ -4,13 +4,13 @@
 
 Рассмотрим на примере, как вывести число с помощью **printf**. Запустим программу по [ссылке](https://cplayground.com/?p=guanaco-cattle-quokka).
 
-![cplayground task6 1](https://github.com/sunduchkov/C/blob/master/cplayground-task6-1.png)
+![cplayground task6 1](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task6-1.png)
 
 Если внимательно посмотреть на вывод, то можно заметить, что после вывода числа 5 на экран, не произошел перевод строки и следующее сообщение оказалось на той же строке. 
 
 Чтобы перейти на следующую строку нужно добавить символ перевода строки – **'\n'**. Запустите [эту программу](https://cplayground.com/?p=cod-moose-weasel) и сравните с предыдущей.
 
-![cplayground task6 2](https://github.com/sunduchkov/C/blob/master/cplayground-task6-2.png)
+![cplayground task6 2](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task6-2.png)
 
 При вызове функции **printf** в первом аргументе передается строка символов, которая описывает, как будут показываться следующие аргументы (формат строки). В предыдущем примере формат строки задавался так:
 
@@ -20,11 +20,12 @@
 
 В строке, которая передается, как первый аргумент функции **printf** можно написать любой текст. Например, запустите [эту программу](https://cplayground.com/?p=lobster-goat-lion).
 
-![cplayground task6 3](https://github.com/sunduchkov/C/blob/master/cplayground-task6-3.png)
+![cplayground task6 3](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task6-3.png)
 
 Кроме чисел, с помощью функции **printf** можно выводить и строки.
 
 Например, в [этой программе](https://cplayground.com/?p=bison-wasp-porcupine)
 
+![cplayground task6 4](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task6-4.png)
 
 [Дальше…](task7)
