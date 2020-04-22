@@ -4,7 +4,7 @@
 
 Посмотрим на программу по [ссылке](https://cplayground.com/?p=newt-pug-dog). Для запуска программы нажмите **Run** вверху-слева.
 
-![cplayground func](https://github.com/sunduchkov/C/blob/master/cplayground-func.png)
+![cplayground func](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-func.png)
 
 В этой программе, кроме функции **main** описана функци **add**.
 
