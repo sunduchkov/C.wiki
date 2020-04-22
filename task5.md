@@ -38,6 +38,6 @@
 
 Запустите программу по [ссылке](https://cplayground.com/?p=goldfinch-opossum-lobster), нажав **Run** вверху-слева.
 
-![cplayground puts](https://github.com/sunduchkov/C/blob/master/cpalyground-string.png)
+![cplayground puts](https://github.com/sunduchkov/C/blob/master/Figures/cpalyground-string.png)
 
 [Дальше…](task6)
