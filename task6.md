@@ -36,7 +36,7 @@
     %% – символ %
     \\ – символ \
 
-Попробуйте вывести различные тексты с использованием этих знаков. Например, как в [этой программе](https://cplayground.com/?p=grouse-loris-wallaby)
+Попробуйте вывести различные тексты с использованием этих знаков. Например, как в [этой программе](https://cplayground.com/?p=grouse-loris-wallaby).
 
 ![cplayground task6 5](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task6-5.png)
 
