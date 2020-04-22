@@ -38,7 +38,7 @@
  
 Откройте программу по [ссылке](https://cplayground.com/?p=eland-swan-sandpiper) и запустите ее, нажав **Run** вверху-слева.
 
-![cplayground sizeof](https://github.com/sunduchkov/C/blob/master/cplayground-sizeof.png)
+![cplayground sizeof](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-sizeof.png)
 
 Результат оператора **sizeof** вы увидите в **exit status**. Попробуйте изменить значение переменной, измениться ли размер памяти, который требуется для ее хранения? Измените тип переменной, попробуйте – **int** и **double**.
 
