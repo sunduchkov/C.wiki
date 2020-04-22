@@ -22,9 +22,7 @@
 
 ![cplayground task6 3](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task6-3.png)
 
-Кроме чисел, с помощью функции **printf** можно выводить и строки.
-
-Например, в [этой программе](https://cplayground.com/?p=bison-wasp-porcupine)
+Кроме чисел, с помощью функции **printf** можно выводить и строки. Например, как в [этой программе](https://cplayground.com/?p=bison-wasp-porcupine).
 
 ![cplayground task6 4](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task6-4.png)
 
