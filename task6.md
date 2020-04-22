@@ -18,7 +18,7 @@
 
 Это означает, что будет выведено целое число, а после него произойдет перевод строки.
 
-В этой строке можно написать любой текст. Например, запустите [эту программу](https://cplayground.com/?p=lobster-goat-lion)
+В строке, которая передается, как первый аргумент функции **printf** можно написать любой текст. Например, запустите [эту программу](https://cplayground.com/?p=lobster-goat-lion).
 
 ![cplayground task6 3](https://github.com/sunduchkov/C/blob/master/cplayground-task6-3.png)
 
