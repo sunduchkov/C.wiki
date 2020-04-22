@@ -10,5 +10,6 @@
 
 Чтобы перейти на следующую строку нужно добавить символ перевода строки – **'\n'**. Запустите [эту программу](https://cplayground.com/?p=cod-moose-weasel) и сравните с предыдущей.
 
+![cplayground task6 2](https://github.com/sunduchkov/C/blob/master/cplayground-task6-2.png)
 
 [Дальше…](task7)
