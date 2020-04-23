@@ -4,4 +4,4 @@
 
 Например рассмотрим [эту программу](https://cplayground.com/?p=chinchilla-badger-salmon) 
 
-![cplayground task7 1](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-teask7-1.png)
+![cplayground task7 1](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task7-1.png)
