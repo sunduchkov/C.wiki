@@ -28,7 +28,7 @@
 
 Всегда ставьте фигурные скобки, чтобы ограничить тело цикла.
 
-Рассмотрим еще один пример с циклом **for**. Запустите [эту программу](https://cplayground.com/?p=chicken-locust-sloth).
+Рассмотрим еще один пример с циклом **for**. Запустите [эту программу](https://cplayground.com/?p=wren-phil-shrew).
 
 ![cplayground task8 2](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task8-2.png)
 
