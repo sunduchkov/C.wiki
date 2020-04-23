@@ -18,5 +18,7 @@
 
 С помощью цикла **while** мы можем эту же программу записать [так](https://cplayground.com/?p=axolotl-falcon-beaver).
 
+![cplayground task7 2](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task7-2.png)
+
 [Дальше…](task8)
 
