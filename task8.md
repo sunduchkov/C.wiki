@@ -30,5 +30,12 @@
 
 Рассмотрим еще один пример с циклом **for**. Запустите [эту программу](https://cplayground.com/?p=chicken-locust-sloth).
 
+![cplayground task8 2](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task8-2.png)
+
+В этом цикле используется другое условие выполнения цикла.
+
+    n < 10
+
+
 
 [Дальше…](task8)
