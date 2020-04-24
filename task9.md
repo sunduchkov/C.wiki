@@ -15,3 +15,5 @@
 ![cplayground task9 1](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task9-1.png)
 
 Для подсчета символов в строке используется тот факт, что строка всегда заканчивается символом **'\0'**. В функции **len** организован цикл **while**, который увеличивает индекс **i** на единицу до тех пор, пока будет верно условие **s[i] != 0**
+
+Рассмотрим [программу копирования строки](https://cplayground.com/?p=kudu-emu-caterpillar).
