@@ -20,3 +20,4 @@
 
 ![cplayground-task9-2](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task9-2.png)
 
+Обратите внимание, что очень важно явно указать размер строки, в которую вы будете копировать.
