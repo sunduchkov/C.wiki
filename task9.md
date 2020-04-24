@@ -11,3 +11,6 @@
     char s[] = "Hello";
 
 Посмотрим на [эту программу](https://cplayground.com/?p=llama-hawk-ibex).
+
+![cplayground task9 1](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task9-1.png)
+
