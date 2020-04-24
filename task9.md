@@ -10,4 +10,4 @@
 
     char s[] = "Hello";
 
- 
+Посмотрим на [эту программу](https://cplayground.com/?p=llama-hawk-ibex).
