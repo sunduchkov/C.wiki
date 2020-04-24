@@ -22,4 +22,8 @@
 
 Обратите внимание, что очень важно явно указать размер строки, в которую вы будете копировать.
 
+Посмотрим на [эту программу](https://cplayground.com/?p=flamingo-hippo-wolf). В этой программе описана функция сравнения строк.
+
+![cplayground-task9-3](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task9-3.png)
+
 [Дальше…](task10)
