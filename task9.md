@@ -28,4 +28,6 @@
 
 Посмотрим на [эту программу](https://cplayground.com/?p=falcon-mosquito-spider). В этой программе реализована функция переворота строки.
 
+![cplayground task9 4](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task9-4.png)
+
 [Дальше…](task10)
