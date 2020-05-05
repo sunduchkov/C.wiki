@@ -26,4 +26,6 @@
 
 ![cplayground-task9-3](https://github.com/sunduchkov/C/blob/master/Figures/cplayground-task9-3.png)
 
+Посмотрим на [эту программу](https://cplayground.com/?p=falcon-mosquito-spider). В этой программе реализована функция переворота строки.
+
 [Дальше…](task10)
